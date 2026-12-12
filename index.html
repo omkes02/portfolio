@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om Kesarwani</title>
+    <meta
+      name="description"
+      content="Om Kesarwani — IT undergrad at IIIT Allahabad and Product Intern at Adobe. Backend systems, AI agents, and C++ networking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a href="#top" class="wordmark" id="wordmark">Om Kesarwani</a>
+        <nav class="nav" aria-label="Navigation">
+          <a href="#experience">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#repositories">GitHub</a>
+          <a href="#skills">Stack</a>
+          <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+            Dark
+          </button>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="intro">
+          <h1 class="hero-name" id="hero-name">Om Kesarwani</h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-bio" id="hero-bio"></p>
+          <div class="inline-links" id="intro-links"></div>
+        </section>
+
+        <section id="experience" class="block">
+          <h2 class="section-label">Experience</h2>
+          <div id="experience-list" class="entries"></div>
+        </section>
+
+        <section id="projects" class="block">
+          <h2 class="section-label">Selected Projects</h2>
+          <div id="projects-list" class="project-list"></div>
+        </section>
+
+        <section id="repositories" class="block">
+          <div class="section-row">
+            <h2 class="section-label">Public GitHub</h2>
+            <a
+              id="all-repos-link"
+              href="https://github.com/omkes02?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="subtle-link"
+            >
+              github.com/omkes02 ↗
+            </a>
+          </div>
+          <div id="repos-table" class="repos-table">
+            <p class="muted small">Loading repositories…</p>
+          </div>
+        </section>
+
+        <section id="skills" class="block">
+          <h2 class="section-label">Technical Stack</h2>
+          <dl id="skills-table" class="spec-table"></dl>
+        </section>
+
+        <section id="background" class="block">
+          <div class="two-col">
+            <div>
+              <h2 class="section-label">Education</h2>
+              <div id="education-list" class="compact-list"></div>
+            </div>
+            <div>
+              <h2 class="section-label">Competitive &amp; Notes</h2>
+              <div id="profiles-inline" class="profiles-inline"></div>
+              <ul id="notes-list" class="plain-list"></ul>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-left" id="footer-contact"></div>
+        <div class="footer-right muted">© <span id="footer-year"></span> Om Kesarwani</div>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="portfolio-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
